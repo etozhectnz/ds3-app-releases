@@ -1,8 +1,0 @@
-* text=auto eol=lf
-# Signed driver files: any change, even in line endings, breaks the signature.
-/crates/ds3-setup/drivers/** -text
-# Left out of the public copy of the code (git archive), see DOCS.md.
-/README.md export-ignore
-/PLAN.md export-ignore
-/DOCS.md export-ignore
-/DECISIONS.md export-ignore
