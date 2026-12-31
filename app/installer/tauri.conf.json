@@ -1,0 +1,22 @@
+{
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "ds3-app",
+    "shortDescription": "DualShock 3 для Windows",
+    "resources": {
+      "../target/release/ds3-setup.exe": "ds3-setup.exe",
+      "../crates/ds3-setup/drivers/dshidmini/LICENSE": "licenses/DsHidMini.txt",
+      "../crates/ds3-setup/drivers/igfilter/LICENSE": "licenses/igfilter.txt",
+      "../crates/ds3-setup/drivers/vigembus/LICENSE": "licenses/ViGEmBus.txt"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "perMachine",
+        "languages": ["Russian"],
+        "installerIcon": "icons/icon.ico",
+        "installerHooks": "installer/hooks.nsh"
+      }
+    }
+  }
+}
